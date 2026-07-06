@@ -1,10 +1,10 @@
+Official implementation of
+
 <div align="center">
 
 <h1>DAWN</h1>
 
-Official implementation of
-
-<b>What Makes Value Learning Efficient in Residual Reinforcement Learning?</b>
+<h1>What Makes Value Learning Efficient in Residual RL?</h1>
 
 Guozheng Ma, Lu Li, Haoyu Wang, Zixuan Liu, Pierre-Luc Bacon, Dacheng Tao
 
